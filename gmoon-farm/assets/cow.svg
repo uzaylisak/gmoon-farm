@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)">
+    <ellipse cx="300" cy="320" rx="220" ry="180" fill="#fff"/>
+    <ellipse cx="240" cy="320" rx="70" ry="50" fill="#3b2b2b"/>
+    <ellipse cx="360" cy="250" rx="60" ry="45" fill="#3b2b2b"/>
+    <ellipse cx="380" cy="360" rx="50" ry="40" fill="#3b2b2b"/>
+    <circle cx="300" cy="190" r="90" fill="#fff"/>
+    <ellipse cx="225" cy="165" rx="35" ry="25" fill="#fff"/>
+    <ellipse cx="375" cy="165" rx="35" ry="25" fill="#fff"/>
+    <path d="M245 140 q-25 -35 -55 -20 q25 0 40 20" fill="#e9d6a8"/>
+    <path d="M355 140 q25 -35 55 -20 q-25 0 -40 20" fill="#e9d6a8"/>
+    <circle cx="270" cy="185" r="10" fill="#1a1a1a"/>
+    <circle cx="330" cy="185" r="10" fill="#1a1a1a"/>
+    <ellipse cx="300" cy="225" rx="58" ry="42" fill="#ffd9d9"/>
+    <circle cx="282" cy="225" r="6" fill="#b36b6b"/>
+    <circle cx="318" cy="225" r="6" fill="#b36b6b"/>
+    <rect x="205" y="420" width="28" height="100" rx="12" fill="#fff"/>
+    <rect x="265" y="440" width="28" height="90" rx="12" fill="#fff"/>
+    <rect x="325" y="440" width="28" height="90" rx="12" fill="#fff"/>
+    <rect x="385" y="420" width="28" height="100" rx="12" fill="#fff"/>
+    <rect x="205" y="505" width="28" height="18" fill="#3b2b2b"/>
+    <rect x="265" y="505" width="28" height="18" fill="#3b2b2b"/>
+    <rect x="325" y="505" width="28" height="18" fill="#3b2b2b"/>
+    <rect x="385" y="505" width="28" height="18" fill="#3b2b2b"/>
+    <path d="M470 320 q40 20 40 60" stroke="#fff" stroke-width="14" fill="none" stroke-linecap="round"/>
+    <circle cx="512" cy="382" r="10" fill="#3b2b2b"/>
+    <ellipse cx="300" cy="420" rx="46" ry="24" fill="#ffb6c1"/>
+    <rect x="285" y="438" width="6" height="18" rx="3" fill="#ff8da1"/>
+    <rect x="295" y="438" width="6" height="18" rx="3" fill="#ff8da1"/>
+    <rect x="305" y="438" width="6" height="18" rx="3" fill="#ff8da1"/>
+    <rect x="315" y="438" width="6" height="18" rx="3" fill="#ff8da1"/>
+  </g>
+</svg>

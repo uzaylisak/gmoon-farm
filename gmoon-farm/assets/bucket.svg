@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220">
+  <defs>
+    <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0%" stop-color="#cfd8dc"/>
+      <stop offset="100%" stop-color="#90a4ae"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 50 h220 l-20 150 a120 20 0 0 1 -180 0 z" fill="url(#metal)" stroke="#6d7378" stroke-width="6"/>
+  <ellipse cx="150" cy="52" rx="110" ry="22" fill="#eceff1" stroke="#6d7378" stroke-width="6"/>
+  <path d="M70 50 q80 -40 160 0" fill="none" stroke="#6d7378" stroke-width="10" stroke-linecap="round"/>
+</svg>
